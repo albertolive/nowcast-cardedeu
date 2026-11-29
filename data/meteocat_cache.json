@@ -1,6 +1,6 @@
 {
-  "lightning_features_20261129_08": {
-    "timestamp": 1795939233.6913252,
+  "lightning_features_20261129_09": {
+    "timestamp": 1795942841.0283456,
     "data": {
       "lightning_count_30km": 0,
       "lightning_count_15km": 0,
@@ -14,6 +14,10 @@
       "lightning_approaching": false,
       "lightning_has_activity": false
     }
+  },
+  "meteocat_rate_limit_cooldown_xdde": {
+    "timestamp": 1795942840.900741,
+    "data": true
   },
   "xema_station_KX_2026-11-29": {
     "timestamp": 1795939834.3362322,
@@ -1373,6 +1377,22 @@
     "timestamp": 1795939833.3714209,
     "data": true
   },
+  "lightning_features_20261129_08": {
+    "timestamp": 1795939233.6913252,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
   "lightning_features_20261129_07": {
     "timestamp": 1795935640.5657995,
     "data": {
@@ -1388,10 +1408,6 @@
       "lightning_approaching": false,
       "lightning_has_activity": false
     }
-  },
-  "meteocat_rate_limit_cooldown_xdde": {
-    "timestamp": 1795935640.4404364,
-    "data": true
   },
   "lightning_features_20261129_06": {
     "timestamp": 1795932035.3266606,
@@ -25042,22 +25058,6 @@
       "smc_precip_intensity": 0,
       "smc_temp_forecast": 13.4,
       "smc_weather_symbol": 21
-    }
-  },
-  "lightning_features_20261124_15": {
-    "timestamp": 1795532442.1190238,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
     }
   }
 }
