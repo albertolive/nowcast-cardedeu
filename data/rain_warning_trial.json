@@ -3,14 +3,14 @@
   "model_id": "d71cadb0e3d2a3678505c1b48519b2ae3e9de778bd7753c352d5d8a0532d7eb7",
   "not_before": "2026-11-18T19:50:00Z",
   "first_issued_at": "2026-11-19T07:30:43.824992Z",
-  "last_shadow_issue": "2026-11-30T15:40:40.766374Z",
+  "last_shadow_issue": "2026-12-01T22:50:41.570724Z",
   "input_counts": {
     "before_activation": 70,
-    "matched": 1632,
+    "matched": 1819,
     "unknown_station": 2
   },
-  "git_commit": "f2382685479f6cf5dc112db220c7990e536bda27",
-  "checked_at": "2026-11-30T15:46:00.993721Z",
+  "git_commit": "15dec898fb65b245c1f0b964e2432d4028569506",
+  "checked_at": "2026-12-01T22:52:12.719312Z",
   "goal": 10,
   "minimum_lead_minutes": 10,
   "observable_onsets": 3,
@@ -22,8 +22,8 @@
     "threshold_mm": 0.2
   },
   "notice": "Only originally issued matching scores. Simulated rain alerts, not Telegram deliveries. Review manually when complete; no promotion.",
-  "scored_until": "2026-11-29T22:00:00Z",
-  "observed_days": 9.91757,
+  "scored_until": "2026-11-30T22:00:00Z",
+  "observed_days": 10.87521,
   "episodes": [
     {
       "onset": "2026-11-24T19:19:00Z",
@@ -196,6 +196,7 @@
     "2026-11-26": "00d47cc560a298ad4cdf0af17c3b76ace4c5bf68149aababdeb2c245c4d65402",
     "2026-11-27": "3c367338af644d59f1a7617b4c6fb6a8a5afbebcc910cf42a6a29d565ce02c33",
     "2026-11-28": "d15cc086c4f99e826b368c21726950e6493326309652560e34276f802017a8f6",
-    "2026-11-29": "5692ec16106b6c19881d9bbf90c8844ebd4acd872ac6da461a3d60fb3d0f91eb"
+    "2026-11-29": "5692ec16106b6c19881d9bbf90c8844ebd4acd872ac6da461a3d60fb3d0f91eb",
+    "2026-11-30": "604421253bf47a88c64748aaac4db2efacf4773060c6b8c4632b5187ee3bef6e"
   }
 }
