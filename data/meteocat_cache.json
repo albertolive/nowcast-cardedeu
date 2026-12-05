@@ -1,6 +1,6 @@
 {
-  "lightning_features_20261205_16": {
-    "timestamp": 1796486437.1087952,
+  "lightning_features_20261205_17": {
+    "timestamp": 1796490039.291023,
     "data": {
       "lightning_count_30km": 0,
       "lightning_count_15km": 0,
@@ -15,8 +15,8 @@
       "lightning_has_activity": false
     }
   },
-  "xdde_2026-12-05_16": {
-    "timestamp": 1796486437.059849,
+  "xdde_2026-12-05_17": {
+    "timestamp": 1796490039.245213,
     "data": []
   },
   "meteocat_rate_limit_cooldown_smc": {
@@ -2720,6 +2720,26 @@
         "estat": ""
       }
     ]
+  },
+  "lightning_features_20261205_16": {
+    "timestamp": 1796486437.1087952,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
+  "xdde_2026-12-05_16": {
+    "timestamp": 1796486437.059849,
+    "data": []
   },
   "lightning_features_20261205_15": {
     "timestamp": 1796482831.10809,
@@ -16872,26 +16892,6 @@
   },
   "lightning_features_20261202_04": {
     "timestamp": 1796184640.681525,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "xdde_2026-12-02_04": {
-    "timestamp": 1796184640.6066551,
-    "data": []
-  },
-  "lightning_features_20261202_03": {
-    "timestamp": 1796181039.415128,
     "data": {
       "lightning_count_30km": 0,
       "lightning_count_15km": 0,
