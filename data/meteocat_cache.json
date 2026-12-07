@@ -1,6 +1,6 @@
 {
-  "lightning_features_20261207_10": {
-    "timestamp": 1796637642.620372,
+  "lightning_features_20261207_11": {
+    "timestamp": 1796641243.314921,
     "data": {
       "lightning_count_30km": 0,
       "lightning_count_15km": 0,
@@ -15,8 +15,8 @@
       "lightning_has_activity": false
     }
   },
-  "xdde_2026-12-07_10": {
-    "timestamp": 1796637642.5617635,
+  "xdde_2026-12-07_11": {
+    "timestamp": 1796641243.2422032,
     "data": []
   },
   "xema_station_KX_2026-12-07": {
@@ -1796,6 +1796,26 @@
   "meteocat_rate_limit_cooldown_smc": {
     "timestamp": 1796638845.1091151,
     "data": true
+  },
+  "lightning_features_20261207_10": {
+    "timestamp": 1796637642.620372,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
+  "xdde_2026-12-07_10": {
+    "timestamp": 1796637642.5617635,
+    "data": []
   },
   "lightning_features_20261207_09": {
     "timestamp": 1796634044.082758,
@@ -19639,26 +19659,6 @@
   },
   "xdde_2026-12-03_14": {
     "timestamp": 1796307037.0436213,
-    "data": []
-  },
-  "lightning_features_20261203_13": {
-    "timestamp": 1796302836.7927785,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "xdde_2026-12-03_13": {
-    "timestamp": 1796302836.6517918,
     "data": []
   }
 }
