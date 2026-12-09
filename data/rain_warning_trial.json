@@ -3,17 +3,17 @@
   "model_id": "d71cadb0e3d2a3678505c1b48519b2ae3e9de778bd7753c352d5d8a0532d7eb7",
   "not_before": "2026-11-18T19:50:00Z",
   "first_issued_at": "2026-11-19T07:30:43.824992Z",
-  "last_shadow_issue": "2026-12-08T15:40:42.943913Z",
+  "last_shadow_issue": "2026-12-09T18:00:53.334481Z",
   "input_counts": {
     "before_activation": 70,
-    "matched": 2779,
-    "unknown_station": 3
+    "matched": 2935,
+    "unknown_station": 4
   },
-  "git_commit": "f2e011abd6ff3f8412fa7f3cca1bbc3204b6ce8d",
-  "checked_at": "2026-12-08T15:41:41.645873Z",
+  "git_commit": "73f0cd28f7308e81f4dca63a3e0305615e908237",
+  "checked_at": "2026-12-09T18:03:25.479318Z",
   "goal": 10,
   "minimum_lead_minutes": 10,
-  "observable_onsets": 5,
+  "observable_onsets": 6,
   "policy": {
     "up": 0.65,
     "down": 0.3,
@@ -22,8 +22,8 @@
     "threshold_mm": 0.2
   },
   "notice": "Only originally issued matching scores. Simulated rain alerts, not Telegram deliveries. Review manually when complete; no promotion.",
-  "scored_until": "2026-12-07T22:00:00Z",
-  "observed_days": 17.28758,
+  "scored_until": "2026-12-08T22:00:00Z",
+  "observed_days": 18.16882,
   "episodes": [
     {
       "onset": "2026-11-24T19:19:00Z",
@@ -235,6 +235,46 @@
           "short_lead_minutes": null
         }
       }
+    },
+    {
+      "onset": "2026-12-08T03:38:00Z",
+      "after": "2026-12-08T03:36:00Z",
+      "last_tip": "2026-12-08T03:38:00Z",
+      "qualified_at": "2026-12-08T03:38:00Z",
+      "mm": 0.2,
+      "excluded": null,
+      "onset_excluded": null,
+      "outcomes": {
+        "issued": {
+          "lead_minutes": null,
+          "confirmation": "2026-12-08T03:40:36.806299Z"
+        },
+        "shadow": {
+          "lead_minutes": null,
+          "confirmation": "2026-12-08T03:40:36.806299Z"
+        },
+        "persistence": {
+          "lead_minutes": null,
+          "confirmation": "2026-12-08T03:40:36.806299Z"
+        }
+      },
+      "onset_outcomes": {
+        "issued": {
+          "lead_minutes": null,
+          "timing_uncertain": false,
+          "short_lead_minutes": null
+        },
+        "shadow": {
+          "lead_minutes": null,
+          "timing_uncertain": false,
+          "short_lead_minutes": null
+        },
+        "persistence": {
+          "lead_minutes": null,
+          "timing_uncertain": false,
+          "short_lead_minutes": null
+        }
+      }
     }
   ],
   "excluded_onsets": {
@@ -242,9 +282,9 @@
   },
   "comparison": {
     "issued": {
-      "storms": 5,
+      "storms": 6,
       "advance": 1,
-      "missed_advance": 4,
+      "missed_advance": 5,
       "timing_uncertain": 0,
       "lead_minutes_median": 14.24,
       "short_lead_only": 0,
@@ -254,9 +294,9 @@
       "false_warnings_per_week": 0.0
     },
     "shadow": {
-      "storms": 5,
+      "storms": 6,
       "advance": 1,
-      "missed_advance": 4,
+      "missed_advance": 5,
       "timing_uncertain": 0,
       "lead_minutes_median": 14.24,
       "short_lead_only": 0,
@@ -266,9 +306,9 @@
       "false_warnings_per_week": 0.0
     },
     "persistence": {
-      "storms": 5,
+      "storms": 6,
       "advance": 0,
-      "missed_advance": 5,
+      "missed_advance": 6,
       "timing_uncertain": 0,
       "lead_minutes_median": null,
       "short_lead_only": 0,
@@ -297,6 +337,7 @@
     "2026-12-04": "e209964d7bba1821ff5ba66d4d245eb2497ba532f62d4f2820863928c75e1576",
     "2026-12-05": "eb3cf292f8537cee8f58f16332c302e8d9d803a3acd188d65da64a6401d38587",
     "2026-12-06": "ee8afb21883d98c07738f93f866eb7ce9e21d3e86dc4302bfb63919e0a965e6d",
-    "2026-12-07": "5199155a1b3420808bf34b98ef51762d3dfda93d1165810ae8a886f3416131e1"
+    "2026-12-07": "5199155a1b3420808bf34b98ef51762d3dfda93d1165810ae8a886f3416131e1",
+    "2026-12-08": "6d22cbc2b8ed0872020d40c1b3a94c8b7f89f2e037ea7f5f3161507c01edf60c"
   }
 }
