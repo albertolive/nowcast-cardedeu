@@ -1,4 +1,20 @@
 {
+  "lightning_features_20261215_01": {
+    "timestamp": 1797296455.5513008,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
   "xema_station_KX_2026-12-15": {
     "timestamp": 1797295256.311234,
     "data": [
@@ -30690,9 +30706,5 @@
       "lightning_approaching": false,
       "lightning_has_activity": false
     }
-  },
-  "xdde_2026-12-08_17": {
-    "timestamp": 1796749243.9611924,
-    "data": []
   }
 }
