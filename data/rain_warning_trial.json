@@ -3,14 +3,14 @@
   "model_id": "d71cadb0e3d2a3678505c1b48519b2ae3e9de778bd7753c352d5d8a0532d7eb7",
   "not_before": "2026-11-18T19:50:00Z",
   "first_issued_at": "2026-11-19T07:30:43.824992Z",
-  "last_shadow_issue": "2026-12-16T00:30:50.711745Z",
+  "last_shadow_issue": "2026-12-16T15:20:40.479172Z",
   "input_counts": {
     "before_activation": 70,
-    "matched": 3837,
+    "matched": 3926,
     "unknown_station": 5
   },
-  "git_commit": "d061635f9f2c5c52e1d48ffe7e3e363df88aba9a",
-  "checked_at": "2026-12-16T00:33:16.788811Z",
+  "git_commit": "882bb1318f3f2399827847fb89211f2df3b0998f",
+  "checked_at": "2026-12-16T15:29:29.315695Z",
   "goal": 10,
   "minimum_lead_minutes": 10,
   "observable_onsets": 7,
