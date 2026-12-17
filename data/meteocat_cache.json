@@ -1,4 +1,34 @@
 {
+  "smc_forecast_20261217_21": {
+    "timestamp": 1797537654.2322059,
+    "data": {
+      "smc_prob_precip_1h": 0,
+      "smc_prob_precip_6h": 0,
+      "smc_precip_intensity": 0,
+      "smc_temp_forecast": 9.7,
+      "smc_weather_symbol": 4
+    }
+  },
+  "lightning_features_20261217_20": {
+    "timestamp": 1797537652.3416724,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
+  "meteocat_rate_limit_cooldown_xdde": {
+    "timestamp": 1797537652.159744,
+    "data": true
+  },
   "smc_forecast_20261217_20": {
     "timestamp": 1797534051.0598202,
     "data": {
@@ -26,7 +56,7 @@
     }
   },
   "xema_station_KX_2026-12-17": {
-    "timestamp": 1797533452.9869127,
+    "timestamp": 1797537655.5248835,
     "data": [
       {
         "station_code": "KX",
@@ -289,6 +319,20 @@
       },
       {
         "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 1.2,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 0.4,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
         "variable_code": 71,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 12.1,
@@ -548,6 +592,20 @@
       },
       {
         "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 11.9,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 11.9,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
         "variable_code": 72,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 0,
@@ -802,13 +860,27 @@
         "station_code": "KX",
         "variable_code": 72,
         "datetime": "2026-12-17T18:00:00+00:00",
+        "value": 0.1,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 0.1,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2026-12-17T19:00:00+00:00",
         "value": 0.1,
         "estat": ""
       }
     ]
   },
   "xema_station_YM_2026-12-17": {
-    "timestamp": 1797533452.2728126,
+    "timestamp": 1797537655.0218987,
     "data": [
       {
         "station_code": "YM",
@@ -1066,6 +1138,20 @@
         "station_code": "YM",
         "variable_code": 3,
         "datetime": "2026-12-17T18:00:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 3,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 3,
+        "datetime": "2026-12-17T19:00:00+00:00",
         "value": 100,
         "estat": ""
       },
@@ -1330,6 +1416,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 32,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 10.6,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 32,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 10.5,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 33,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 92,
@@ -1584,6 +1684,20 @@
         "station_code": "YM",
         "variable_code": 33,
         "datetime": "2026-12-17T18:00:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 33,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 33,
+        "datetime": "2026-12-17T19:00:00+00:00",
         "value": 100,
         "estat": ""
       },
@@ -1848,6 +1962,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 35,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 1.2,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 35,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 0.3,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 40,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 9.5,
@@ -2103,6 +2231,20 @@
         "variable_code": 40,
         "datetime": "2026-12-17T18:00:00+00:00",
         "value": 10.7,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 40,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 10.6,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 40,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 10.5,
         "estat": ""
       },
       {
@@ -2366,6 +2508,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 42,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 10.5,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 42,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 10.4,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 44,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 88,
@@ -2620,6 +2776,20 @@
         "station_code": "YM",
         "variable_code": 44,
         "datetime": "2026-12-17T18:00:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 44,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 100,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 44,
+        "datetime": "2026-12-17T19:00:00+00:00",
         "value": 100,
         "estat": ""
       },
@@ -2884,6 +3054,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 71,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 12.7,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 71,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 12.6,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 72,
         "datetime": "2026-12-17T00:00:00+00:00",
         "value": 0,
@@ -3140,6 +3324,20 @@
         "datetime": "2026-12-17T18:00:00+00:00",
         "value": 0.2,
         "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 72,
+        "datetime": "2026-12-17T18:30:00+00:00",
+        "value": 0.2,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 72,
+        "datetime": "2026-12-17T19:00:00+00:00",
+        "value": 0.1,
+        "estat": ""
       }
     ]
   },
@@ -3168,10 +3366,6 @@
       "lightning_approaching": false,
       "lightning_has_activity": false
     }
-  },
-  "meteocat_rate_limit_cooldown_xdde": {
-    "timestamp": 1797530450.0759468,
-    "data": true
   },
   "smc_forecast_20261217_18": {
     "timestamp": 1797526846.6284506,
@@ -33883,38 +34077,6 @@
   },
   "lightning_features_20261210_19": {
     "timestamp": 1796929278.0266378,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "lightning_features_20261210_18": {
-    "timestamp": 1796925768.770522,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "lightning_features_20261210_17": {
-    "timestamp": 1796922639.2270546,
     "data": {
       "lightning_count_30km": 0,
       "lightning_count_15km": 0,
