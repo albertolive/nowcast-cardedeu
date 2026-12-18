@@ -26,7 +26,7 @@
     }
   },
   "xema_station_KX_2026-12-18": {
-    "timestamp": 1797576649.4581814,
+    "timestamp": 1797580251.2309864,
     "data": [
       {
         "station_code": "KX",
@@ -116,6 +116,20 @@
         "station_code": "KX",
         "variable_code": 35,
         "datetime": "2026-12-18T06:00:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2026-12-18T07:00:00+00:00",
         "value": 0,
         "estat": ""
       },
@@ -212,6 +226,20 @@
       },
       {
         "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 11.9,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 11.9,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
         "variable_code": 72,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 0,
@@ -300,11 +328,25 @@
         "datetime": "2026-12-18T06:00:00+00:00",
         "value": 0,
         "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 0,
+        "estat": ""
       }
     ]
   },
   "xema_station_YM_2026-12-18": {
-    "timestamp": 1797576648.8499954,
+    "timestamp": 1797580250.7095976,
     "data": [
       {
         "station_code": "YM",
@@ -395,6 +437,20 @@
         "variable_code": 3,
         "datetime": "2026-12-18T06:00:00+00:00",
         "value": 80,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 3,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 84,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 3,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 85,
         "estat": ""
       },
       {
@@ -490,6 +546,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 32,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 6.2,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 32,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 6.1,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 33,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 98,
@@ -581,6 +651,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 33,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 82,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 33,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 83,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 35,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 0,
@@ -667,6 +751,20 @@
         "station_code": "YM",
         "variable_code": 35,
         "datetime": "2026-12-18T06:00:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 35,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 35,
+        "datetime": "2026-12-18T07:00:00+00:00",
         "value": 0,
         "estat": ""
       },
@@ -763,6 +861,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 40,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 6.5,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 40,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 6.4,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 42,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 7.8,
@@ -850,6 +962,20 @@
         "variable_code": 42,
         "datetime": "2026-12-18T06:00:00+00:00",
         "value": 6.5,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 42,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 5.9,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 42,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 5.7,
         "estat": ""
       },
       {
@@ -945,6 +1071,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 44,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 80,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 44,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 80,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 71,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 12.5,
@@ -1036,6 +1176,20 @@
       },
       {
         "station_code": "YM",
+        "variable_code": 71,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 12.4,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 71,
+        "datetime": "2026-12-18T07:00:00+00:00",
+        "value": 12.3,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
         "variable_code": 72,
         "datetime": "2026-12-18T00:00:00+00:00",
         "value": 0,
@@ -1122,6 +1276,20 @@
         "station_code": "YM",
         "variable_code": 72,
         "datetime": "2026-12-18T06:00:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 72,
+        "datetime": "2026-12-18T06:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "YM",
+        "variable_code": 72,
+        "datetime": "2026-12-18T07:00:00+00:00",
         "value": 0,
         "estat": ""
       }
