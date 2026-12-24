@@ -1,6 +1,6 @@
 {
   "radar": {
-    "cached_at": 1798137047.478281,
+    "cached_at": 1798138853.78739,
     "data": {
       "aemet_radar_dbz": 0.0,
       "aemet_radar_has_echo": false,
@@ -10,14 +10,14 @@
       "aemet_radar_coverage_20km": 0.0,
       "aemet_radar_echoes_found": false,
       "aemet_radar_available": true,
-      "aemet_radar_frame_md5": "b8f712f68481fb128e58c83f3deb8e5c",
-      "aemet_radar_frame_bytes": 8545,
-      "aemet_radar_fetched_at": "2026-12-24T18:30:47.439777+00:00",
+      "aemet_radar_frame_md5": "238269eebb671ac22092c0ab05507e7d",
+      "aemet_radar_frame_bytes": 8531,
+      "aemet_radar_fetched_at": "2026-12-24T19:00:53.748728+00:00",
       "aemet_radar_same_frame_streak": 0
     }
   },
   "forecast": {
-    "cached_at": 1798133457.835206,
+    "cached_at": 1798138855.094735,
     "data": {
       "aemet_prob_precip": 0,
       "aemet_prob_storm": 0,
