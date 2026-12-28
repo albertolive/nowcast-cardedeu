@@ -1,4 +1,22 @@
 {
+  "smc_forecast_20261228_05": {
+    "timestamp": 1798431654.385069,
+    "data": {
+      "smc_prob_precip_1h": 0,
+      "smc_prob_precip_6h": 0,
+      "smc_precip_intensity": 0,
+      "smc_temp_forecast": 6.5,
+      "smc_weather_symbol": 1
+    }
+  },
+  "meteocat_rate_limit_cooldown_xema": {
+    "timestamp": 1798430463.3800738,
+    "data": true
+  },
+  "xema_rate_limit_cooldown": {
+    "timestamp": 1798430463.3800738,
+    "data": true
+  },
   "lightning_features_20261228_04": {
     "timestamp": 1798430460.9182165,
     "data": {
@@ -17,14 +35,6 @@
   },
   "meteocat_rate_limit_cooldown_xdde": {
     "timestamp": 1798430460.7575555,
-    "data": true
-  },
-  "meteocat_rate_limit_cooldown_xema": {
-    "timestamp": 1798430463.3800738,
-    "data": true
-  },
-  "xema_rate_limit_cooldown": {
-    "timestamp": 1798430463.3800738,
     "data": true
   },
   "lightning_features_20261228_03": {
@@ -23873,15 +23883,5 @@
         "estat": ""
       }
     ]
-  },
-  "smc_forecast_20261224_00": {
-    "timestamp": 1798066864.6477447,
-    "data": {
-      "smc_prob_precip_1h": 0,
-      "smc_prob_precip_6h": 0,
-      "smc_precip_intensity": 0,
-      "smc_temp_forecast": 6.0,
-      "smc_weather_symbol": 2
-    }
   }
 }
