@@ -1,4 +1,38 @@
 {
+  "smc_forecast_20261229_21": {
+    "timestamp": 1798574435.9227583,
+    "data": {
+      "smc_prob_precip_1h": 0,
+      "smc_prob_precip_6h": 0,
+      "smc_precip_intensity": 0,
+      "smc_temp_forecast": 8.8,
+      "smc_weather_symbol": 4
+    }
+  },
+  "lightning_features_20261229_20": {
+    "timestamp": 1798574434.1496449,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
+  "meteocat_rate_limit_cooldown_xema": {
+    "timestamp": 1798571441.9809854,
+    "data": true
+  },
+  "xema_rate_limit_cooldown": {
+    "timestamp": 1798571441.9809854,
+    "data": true
+  },
   "smc_forecast_20261229_20": {
     "timestamp": 1798571441.4195836,
     "data": {
@@ -54,14 +88,6 @@
       "lightning_approaching": false,
       "lightning_has_activity": false
     }
-  },
-  "meteocat_rate_limit_cooldown_xema": {
-    "timestamp": 1798571441.9809854,
-    "data": true
-  },
-  "xema_rate_limit_cooldown": {
-    "timestamp": 1798571441.9809854,
-    "data": true
   },
   "smc_forecast_20261229_18": {
     "timestamp": 1798563645.5749302,
@@ -11404,32 +11430,6 @@
       "smc_prob_precip_6h": 0,
       "smc_precip_intensity": 0,
       "smc_temp_forecast": 11.6,
-      "smc_weather_symbol": 1
-    }
-  },
-  "lightning_features_20261226_08": {
-    "timestamp": 1798272040.332343,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "smc_forecast_20261226_08": {
-    "timestamp": 1798268446.1168878,
-    "data": {
-      "smc_prob_precip_1h": 0,
-      "smc_prob_precip_6h": 0,
-      "smc_precip_intensity": 0,
-      "smc_temp_forecast": 9.4,
       "smc_weather_symbol": 1
     }
   }
