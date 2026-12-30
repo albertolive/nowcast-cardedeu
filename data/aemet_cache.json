@@ -1,6 +1,6 @@
 {
   "radar": {
-    "cached_at": 1798600244.83222,
+    "cached_at": 1798601443.506971,
     "data": {
       "aemet_radar_dbz": 0.0,
       "aemet_radar_has_echo": false,
@@ -12,12 +12,12 @@
       "aemet_radar_available": true,
       "aemet_radar_frame_md5": "334774d56149d1abcee223d1d7f3868d",
       "aemet_radar_frame_bytes": 6385,
-      "aemet_radar_fetched_at": "2026-12-30T03:10:44.792712+00:00",
-      "aemet_radar_same_frame_streak": 2
+      "aemet_radar_fetched_at": "2026-12-30T03:30:43.467359+00:00",
+      "aemet_radar_same_frame_streak": 3
     }
   },
   "forecast": {
-    "cached_at": 1798597839.124529,
+    "cached_at": 1798601444.788642,
     "data": {
       "aemet_prob_precip": 0,
       "aemet_prob_storm": 0,
