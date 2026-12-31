@@ -1,4 +1,30 @@
 {
+  "smc_forecast_20261231_10": {
+    "timestamp": 1798707640.6034136,
+    "data": {
+      "smc_prob_precip_1h": 0,
+      "smc_prob_precip_6h": 0,
+      "smc_precip_intensity": 0,
+      "smc_temp_forecast": 9.8,
+      "smc_weather_symbol": 3
+    }
+  },
+  "lightning_features_20261231_09": {
+    "timestamp": 1798707638.289424,
+    "data": {
+      "lightning_count_30km": 0,
+      "lightning_count_15km": 0,
+      "lightning_count_15km_1h": 0,
+      "lightning_count_30km_1h": 0,
+      "lightning_nearest_km": 60,
+      "lightning_nearest_bearing": null,
+      "lightning_nearest_compass": null,
+      "lightning_cloud_ground": 0,
+      "lightning_max_current_ka": 0.0,
+      "lightning_approaching": false,
+      "lightning_has_activity": false
+    }
+  },
   "smc_forecast_20261231_09": {
     "timestamp": 1798704044.8683996,
     "data": {
@@ -30,11 +56,11 @@
     "data": true
   },
   "meteocat_rate_limit_cooldown_xema": {
-    "timestamp": 1798703440.6078224,
+    "timestamp": 1798707641.1021156,
     "data": true
   },
   "xema_rate_limit_cooldown": {
-    "timestamp": 1798703440.6078224,
+    "timestamp": 1798707641.1021156,
     "data": true
   },
   "smc_forecast_20261231_08": {
@@ -8248,32 +8274,6 @@
       "smc_prob_precip_6h": 0,
       "smc_precip_intensity": 0,
       "smc_temp_forecast": 9.2,
-      "smc_weather_symbol": 3
-    }
-  },
-  "lightning_features_20261227_19": {
-    "timestamp": 1798398656.137436,
-    "data": {
-      "lightning_count_30km": 0,
-      "lightning_count_15km": 0,
-      "lightning_count_15km_1h": 0,
-      "lightning_count_30km_1h": 0,
-      "lightning_nearest_km": 60,
-      "lightning_nearest_bearing": null,
-      "lightning_nearest_compass": null,
-      "lightning_cloud_ground": 0,
-      "lightning_max_current_ka": 0.0,
-      "lightning_approaching": false,
-      "lightning_has_activity": false
-    }
-  },
-  "smc_forecast_20261227_19": {
-    "timestamp": 1798394455.7206726,
-    "data": {
-      "smc_prob_precip_1h": 0,
-      "smc_prob_precip_6h": 0,
-      "smc_precip_intensity": 0,
-      "smc_temp_forecast": 9.4,
       "smc_weather_symbol": 3
     }
   }
