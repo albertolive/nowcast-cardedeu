@@ -20,7 +20,7 @@
     "data": []
   },
   "xema_station_KX_2027-01-02": {
-    "timestamp": 1798857709.5978835,
+    "timestamp": 1798861910.5185595,
     "data": [
       {
         "station_code": "KX",
@@ -59,6 +59,20 @@
       },
       {
         "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2027-01-02T02:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 35,
+        "datetime": "2027-01-02T03:00:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
         "variable_code": 71,
         "datetime": "2027-01-02T00:00:00+00:00",
         "value": 12.1,
@@ -94,6 +108,20 @@
       },
       {
         "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2027-01-02T02:30:00+00:00",
+        "value": 11.9,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 71,
+        "datetime": "2027-01-02T03:00:00+00:00",
+        "value": 12,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
         "variable_code": 72,
         "datetime": "2027-01-02T00:00:00+00:00",
         "value": 0,
@@ -124,6 +152,20 @@
         "station_code": "KX",
         "variable_code": 72,
         "datetime": "2027-01-02T02:00:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2027-01-02T02:30:00+00:00",
+        "value": 0,
+        "estat": ""
+      },
+      {
+        "station_code": "KX",
+        "variable_code": 72,
+        "datetime": "2027-01-02T03:00:00+00:00",
         "value": 0,
         "estat": ""
       }
